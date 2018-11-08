@@ -11,3 +11,16 @@
 
 1. react+springboot+jpa+oracle
 
+# UI design
+
+Menu: 
+棋谱：
+个人棋谱
+收藏棋谱
+分析棋谱
+
+AI分析：
+
+
+
+
