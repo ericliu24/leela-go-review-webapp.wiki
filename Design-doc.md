@@ -12,7 +12,11 @@
 1. react+springboot+jpa+oracle
 
 # UI design
-
+Philosophy: user-centered, function-oriented,content-driven.
+Best practice:
+* Simple. Easy to use. Best UI is the one that users don't notice.
+* Consistence. Use a standard UI library. Create an uniform 'look and feel' throughout the whole website.
+* Use terms users understand. 
 Menu: 
 棋谱：
 个人棋谱
