@@ -24,7 +24,7 @@ Best practice:
 
 
 ***
- 
+ ## home page layout
 Menu: 
 棋谱：
 个人棋谱
